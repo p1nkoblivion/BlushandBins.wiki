@@ -1,5 +1,3 @@
-# Themed for different hobbies!
-
 ## Workbench
 
 ## Gardeners Bench
