@@ -1,4 +1,4 @@
-### What it comfortably holds
+# What it comfortably holds
 
 * Nuggets
 * Metal Bits
@@ -34,14 +34,14 @@
 
 ## Current Compatability
 
-# Blush Library
+### Blush Library
 
 * Verdant resin
 * Plugs
 * Vials
 * Wood chips
 
-# Aldi's Classes
+### Aldi's Classes
 
 * Embraced quartz variants
 * Repair parts
