@@ -18,3 +18,25 @@
 - Holds all fruits + veggies of any size
 
 ![alt](https://storage.ko-fi.com/cdn/useruploads/display/e72d224a-e181-4815-a74c-93d02ae8d3b5_2026-06-18_10-54-10.png)
+
+## Bakery Ladder
+- Multi Shelf ladder that stores Bread or Pie slices
+- Top two shelves hold up to 4 pieces/slices
+- Bottom 2 shelves store up to 8 pieces/slices
+
+![alt](https://storage.ko-fi.com/cdn/useruploads/display/5949801d-f93c-47b7-8309-29223c1a245a_2026-06-18_10-52-17.png)
+
+## Mushroom Baskets
+
+An arrangement of 20 separate baskets, each capable of holding up to a stack of raw mushrooms.
+
+![alt](https://storage.ko-fi.com/cdn/useruploads/display/f15102cd-38be-4bba-aca6-c209c4c1d5d6_2026-06-18_10-57-54.png)
+
+## Beekeepers Shelves
+
+A 3 x 3 x 1 shelving unit with specified storage slots for you apiary!
+5
+2
+6
+
+![alt](https://storage.ko-fi.com/cdn/useruploads/display/24190049-ddb4-4a9a-a0b2-743961040f0f_2026-06-18_10-49-14.png)
