@@ -35,8 +35,10 @@ An arrangement of 20 separate baskets, each capable of holding up to a stack of 
 ## Beekeepers Shelves
 
 A 3 x 3 x 1 shelving unit with specified storage slots for you apiary!
-5
-2
-6
+Has 4 built in crocks with the sole purpose of storing honey comb. These crocks each hold up to 64 honey comb at a time.
+2 built in crates used for storing beeswax, each crate can hold up to 128 at a time.
+8 jars reserved for honey! You are able to store up to 10L or 1 bucket of honey within each jar!
+
+Also has built in flower pots on either side for a little extra flavor!
 
 ![alt](https://storage.ko-fi.com/cdn/useruploads/display/24190049-ddb4-4a9a-a0b2-743961040f0f_2026-06-18_10-49-14.png)
